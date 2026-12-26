@@ -3,6 +3,7 @@
 .vs
 .vscode
 .env
+.venv/
 # User-specific files
 *.rsuser
 *.suo
